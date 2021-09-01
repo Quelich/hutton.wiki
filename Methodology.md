@@ -1,6 +1,6 @@
 ## Methodology ##
 ## 1. Data preparation
- - Find rock sample images 
+ - Find example rock images 
  - Augment data for tf.data.Datasets
 ## 2. Data preprocessing
  - Feature Normalization
